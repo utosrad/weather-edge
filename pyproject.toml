@@ -1,0 +1,20 @@
+[project]
+name = "weather-edge"
+version = "0.1.0"
+description = "Fair-value pricing and Kelly sizing for Polymarket temperature markets"
+requires-python = ">=3.11"
+dependencies = ["numpy==2.5.1", "scipy==1.18.0", "requests==2.34.2"]
+
+[project.scripts]
+weather-edge = "weather_edge.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
